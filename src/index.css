@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --focus-ring: #0B3B8C;
+    --scrollbar-track: #f1f5f9;
+    --scrollbar-thumb: #64748b;
+    color-scheme: light dark;
+    scroll-padding-top: 5.5rem;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --focus-ring: #60a5fa;
+      --scrollbar-track: #0f172a;
+      --scrollbar-thumb: #475569;
+    }
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  /* Indicador de foco accesible de alto contraste en modo claro y oscuro (WCAG 1.4.11) */
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2.5px solid var(--focus-ring);
+    outline-offset: 3px;
+    border-radius: 0.5rem;
+  }
+
+  /* Evita zoom automático en iOS y garantiza buena legibilidad */
+  input,
+  select,
+  textarea {
+    font: inherit;
+    font-size: max(1rem, 1em);
+  }
+}
+
+/* Utilidad accesible para lectores de pantalla */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Patrón sutil adaptable automáticamente a modo claro y oscuro */
+.bg-institutional-grid {
+  background-image: radial-gradient(rgba(11, 59, 140, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .bg-institutional-grid {
+    background-image: radial-gradient(rgba(148, 163, 184, 0.09) 1px, transparent 1px);
+  }
+}
+
+.bg-hero-mesh {
+  background: radial-gradient(circle at 18% 22%, rgba(37, 99, 235, 0.28) 0%, transparent 48%),
+    radial-gradient(circle at 85% 75%, rgba(245, 158, 11, 0.18) 0%, transparent 45%);
+}
