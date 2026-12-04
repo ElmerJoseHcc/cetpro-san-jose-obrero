@@ -1,9 +1,3 @@
-/**
- * Datos institucionales, académicos y de vida estudiantil del CETPRO "San José Obrero".
- * Basado en el Plan Anual de Trabajo (PAT) oficial de la institución.
- * Puedes editar fácilmente las especialidades, preguntas frecuentes o actividades aquí.
- */
-
 export const NAV_LINKS = [
   { label: 'Inicio', href: '#inicio' },
   { label: 'Nosotros', href: '#nosotros' },
@@ -102,10 +96,6 @@ export const VALUES_DATA = [
   },
 ];
 
-/**
- * Especialidades / Programas de Estudio (editables).
- * Cada especialidad indica duración modular, horas referenciales, módulos y certificación MINEDU.
- */
 export const SPECIALTIES_DATA = [
   {
     id: 'estetica-personal',

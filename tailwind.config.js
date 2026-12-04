@@ -1,6 +1,4 @@
-/** @type {import('tailwindcss').Config} */
 export default {
-  // Detecta automáticamente el tema claro u oscuro del teléfono/sistema operativo
   darkMode: 'media',
   content: [
     './index.html',

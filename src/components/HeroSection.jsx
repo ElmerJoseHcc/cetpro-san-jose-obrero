@@ -16,8 +16,6 @@ export default function HeroSection() {
   const heroRef = useRef(null);
   const prefersReducedMotion = useReducedMotion();
 
-  // Animación vinculada al scroll (useScroll + useTransform):
-  // La imagen principal se desvanece suavemente (opacity 1 -> 0) con efecto escala/parallax.
   const { scrollYProgress } = useScroll({
     target: heroRef,
     offset: ['start start', 'end start'],
@@ -48,7 +46,6 @@ export default function HeroSection() {
       aria-labelledby="hero-heading"
       className="relative min-h-[92dvh] lg:min-h-[96dvh] flex items-center overflow-hidden bg-cetpro-navy text-white pt-28 pb-20 lg:pt-32 lg:pb-28"
     >
-      {/* Fondo de imagen con efecto Scroll Fade-Out + Escala Parallax */}
       <motion.div
         style={{
           opacity: bgOpacity,
@@ -65,7 +62,6 @@ export default function HeroSection() {
           height="900"
           className="w-full h-full object-cover object-center"
         />
-        {/* Superposición institucional azul profundo para máxima legibilidad */}
         <div
           className="absolute inset-0 bg-gradient-to-r from-[#07255B]/95 via-[#0B3B8C]/85 to-[#0B3B8C]/55"
           aria-hidden="true"
@@ -76,17 +72,14 @@ export default function HeroSection() {
         />
       </motion.div>
 
-      {/* Textura luminosa decorativa */}
       <div className="absolute inset-0 z-0 bg-hero-mesh pointer-events-none" aria-hidden="true" />
 
-      {/* Contenido Principal */}
       <motion.div
         style={{ y: contentY, opacity: contentOpacity }}
         className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full"
       >
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="lg:col-span-7">
-            {/* Badge Superior Oficial */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -102,7 +95,6 @@ export default function HeroSection() {
               <span className="hidden sm:inline text-white/90">Certificación a nombre del MINEDU</span>
             </motion.div>
 
-            {/* Título Principal Impactante */}
             <motion.h1
               id="hero-heading"
               initial={{ opacity: 0, y: 24 }}
@@ -116,7 +108,6 @@ export default function HeroSection() {
               </span>
             </motion.h1>
 
-            {/* Subtítulo */}
             <motion.p
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
@@ -127,7 +118,6 @@ export default function HeroSection() {
               mercado laboral.
             </motion.p>
 
-            {/* Botones de Acción */}
             <motion.div
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
@@ -163,7 +153,6 @@ export default function HeroSection() {
               </motion.a>
             </motion.div>
 
-            {/* Banner visible en móvil/tablet del Plus de Cuidado Infantil */}
             <motion.a
               href="#cuidado-infantil"
               initial={{ opacity: 0, y: 16 }}
@@ -187,7 +176,6 @@ export default function HeroSection() {
               </div>
             </motion.a>
 
-            {/* Píldoras informativas rápidas */}
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -205,7 +193,6 @@ export default function HeroSection() {
             </motion.div>
           </div>
 
-          {/* Tarjeta Flotante Destacada en Desktop con Enfoque Resaltante en Cuidado Infantil */}
           <motion.div
             initial={{ opacity: 0, scale: 0.94, y: 24 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -234,7 +221,6 @@ export default function HeroSection() {
                 oficial del Ministerio de Educación.
               </p>
 
-              {/* BLOQUE DESTACADO DIFERENCIAL: CUIDADO INFANTIL */}
               <motion.a
                 href="#cuidado-infantil"
                 whileHover={{ scale: 1.02 }}
@@ -284,7 +270,6 @@ export default function HeroSection() {
         </div>
       </motion.div>
 
-      {/* Indicador sutil de desplazamiento */}
       <motion.a
         href="#trayectoria"
         aria-label="Desplazarse hacia los indicadores institucionales"

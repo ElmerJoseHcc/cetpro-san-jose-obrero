@@ -44,7 +44,6 @@ export default function SpecialtiesSection({ onSelectSpecialty }) {
       aria-labelledby="specialties-heading"
       className="py-16 sm:py-20 lg:py-28 bg-slate-900 dark:bg-[#050B18] text-white relative overflow-hidden transition-colors"
     >
-      {/* Luces decorativas institucionales */}
       <div
         className="absolute top-0 left-1/4 w-96 h-96 bg-cetpro-blue/35 rounded-full blur-3xl pointer-events-none"
         aria-hidden="true"
@@ -55,7 +54,6 @@ export default function SpecialtiesSection({ onSelectSpecialty }) {
       />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Encabezado */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -93,7 +91,6 @@ export default function SpecialtiesSection({ onSelectSpecialty }) {
           </div>
         </motion.div>
 
-        {/* Grid de Especialidades */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
           {SPECIALTIES_DATA.map((item, idx) => {
             const IconComponent = SPECIALTY_ICONS[item.icon] || Briefcase;
@@ -109,7 +106,6 @@ export default function SpecialtiesSection({ onSelectSpecialty }) {
                 whileHover={{ y: -7 }}
                 className="group rounded-3xl bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 overflow-hidden shadow-xl border border-white/10 dark:border-slate-800 hover:border-amber-400/70 dark:hover:border-amber-400/70 transition-all flex flex-col"
               >
-                {/* Cabecera Visual de la Tarjeta */}
                 <div className="relative h-52 overflow-hidden bg-gradient-to-br from-cetpro-navy via-cetpro-blue to-sky-700">
                   {!hasImgError ? (
                     <img
@@ -132,7 +128,6 @@ export default function SpecialtiesSection({ onSelectSpecialty }) {
                     aria-hidden="true"
                   />
 
-                  {/* Badge superior */}
                   <div className="absolute top-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2">
                     <span className="px-3 py-1 rounded-full text-xs font-bold bg-cetpro-navy/85 text-white backdrop-blur-md border border-white/15">
                       {item.category}
@@ -142,7 +137,6 @@ export default function SpecialtiesSection({ onSelectSpecialty }) {
                     </span>
                   </div>
 
-                  {/* Ícono flotante */}
                   <div className="absolute bottom-3.5 left-5 right-5 flex items-center justify-between gap-2 text-white">
                     <div className="inline-flex items-center gap-2 text-xs font-semibold text-amber-200 min-w-0">
                       <Clock className="w-4 h-4 text-amber-400 shrink-0" aria-hidden="true" />
@@ -154,7 +148,6 @@ export default function SpecialtiesSection({ onSelectSpecialty }) {
                   </div>
                 </div>
 
-                {/* Cuerpo de la Tarjeta */}
                 <div className="p-5 sm:p-6 flex-1 flex flex-col">
                   <h3 className="text-xl font-extrabold text-slate-900 dark:text-white group-hover:text-cetpro-blue dark:group-hover:text-amber-300 transition-colors leading-snug">
                     {item.title}
@@ -164,7 +157,6 @@ export default function SpecialtiesSection({ onSelectSpecialty }) {
                     {item.description}
                   </p>
 
-                  {/* Módulos referenciales */}
                   <div className="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 space-y-2 flex-1">
                     <p className="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
                       Módulos formativos ({item.hours}):
@@ -185,7 +177,6 @@ export default function SpecialtiesSection({ onSelectSpecialty }) {
                     </ul>
                   </div>
 
-                  {/* Certificación Oficial */}
                   <div className="mt-5 px-3.5 py-2.5 rounded-xl bg-blue-50/90 dark:bg-blue-950/60 border border-blue-100 dark:border-blue-800/60 flex items-center gap-2.5">
                     <Award className="w-4 h-4 text-cetpro-blue dark:text-amber-300 shrink-0" aria-hidden="true" />
                     <span className="text-xs font-bold text-cetpro-navy dark:text-blue-100">
@@ -193,7 +184,6 @@ export default function SpecialtiesSection({ onSelectSpecialty }) {
                     </span>
                   </div>
 
-                  {/* Acciones */}
                   <div className="mt-5 flex items-center gap-2.5">
                     <a
                       href="#contacto"

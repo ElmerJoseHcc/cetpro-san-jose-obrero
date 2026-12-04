@@ -44,7 +44,6 @@ export default function AdmissionFaqSection() {
       className="py-16 sm:py-20 lg:py-28 bg-white dark:bg-slate-950 relative overflow-hidden transition-colors"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Parte 1: Proceso de Admisión / Matrícula */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -68,7 +67,6 @@ export default function AdmissionFaqSection() {
         </motion.div>
 
         <div className="mt-12 relative">
-          {/* Línea conectora en desktop */}
           <div
             className="hidden lg:block absolute top-14 left-[16%] right-[16%] h-0.5 bg-gradient-to-r from-blue-200 via-amber-300 to-blue-200 dark:from-blue-900 dark:via-amber-500/60 dark:to-blue-900"
             aria-hidden="true"
@@ -120,7 +118,6 @@ export default function AdmissionFaqSection() {
           </div>
         </div>
 
-        {/* Parte 2: Preguntas Frecuentes (Acordeón Animado Accesible) */}
         <div className="mt-20 sm:mt-24 max-w-4xl mx-auto" aria-labelledby="faq-heading">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
             <div>

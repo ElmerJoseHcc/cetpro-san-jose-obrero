@@ -24,7 +24,6 @@ export default function App() {
 
   return (
     <div className="min-h-dvh flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 transition-colors duration-200 overflow-x-clip">
-      {/* Enlace de salto accesible para navegación con teclado */}
       <a
         href="#contenido-principal"
         className="visually-hidden focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2.5 focus:rounded-xl focus:bg-cetpro-navy focus:text-white focus:font-bold focus:shadow-lg"

@@ -1,8 +1,3 @@
-/**
- * Configuración centralizada de datos oficiales, enlaces de contacto, ubicación exacta
- * e integraciones de correo del CETPRO "San José Obrero" (Subtanjalla, Ica).
- */
-
 export const SITE_CONFIG = {
   institution: {
     shortName: 'CETPRO "San José Obrero"',
@@ -37,7 +32,6 @@ export const SITE_CONFIG = {
 
     facebookUrl: 'https://www.facebook.com/profile.php?id=100057174021380',
 
-    // Coordenadas exactas decodificadas del Plus Code oficial X772+8P Ica (Q, 11004 - junto a Loza Deportiva Fonavi Las Colinas)
     location: {
       lat: -14.036688,
       lng: -75.748063,
@@ -46,7 +40,6 @@ export const SITE_CONFIG = {
       reference: 'Junto a la Loza Deportiva Fonavi Las Colinas — La Angostura, Subtanjalla',
     },
 
-    // Vista Satelital Híbrida (t=h) y Vista Mapa de Calles (t=m) con pin rojo exacto en Q, 11004 (zoom 18)
     googleMapsHybridEmbedUrl:
       'https://maps.google.com/maps?q=-14.036688,-75.748063&hl=es&z=18&t=h&output=embed',
     googleMapsRoadmapEmbedUrl:
@@ -57,13 +50,8 @@ export const SITE_CONFIG = {
       'https://www.google.com/maps/dir/?api=1&destination=-14.036688,-75.748063',
   },
 
-  /**
-   * Configuración para el envío de correos del formulario de contacto.
-   * Soporta Formspree o EmailJS reemplazando los placeholders cuando tengas tus llaves,
-   * además de canal directo a sanjoseobreroica@gmail.com.
-   */
   mailProvider: {
-    preferred: 'formspree', // Cambia a 'emailjs' si prefieres usar EmailJS
+    preferred: 'formspree',
     formspreeEndpoint: 'https://formspree.io/f/[TU_ID_FORMSPREE]',
     emailjs: {
       serviceId: '[TU_EMAILJS_SERVICE_ID]',
@@ -73,9 +61,6 @@ export const SITE_CONFIG = {
   },
 };
 
-/**
- * Genera el enlace directo a WhatsApp oficial (+51 978 588 176).
- */
 export function getWhatsAppUrl(customMessage) {
   const message = encodeURIComponent(
     customMessage || SITE_CONFIG.contact.whatsappDefaultMessage

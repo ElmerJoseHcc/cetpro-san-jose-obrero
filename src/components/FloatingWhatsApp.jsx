@@ -17,7 +17,6 @@ export default function FloatingWhatsApp() {
         whileTap={{ scale: 0.95 }}
         className="group relative flex items-center gap-2.5 pl-4 pr-4 sm:pr-5 py-3.5 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-slate-950 font-extrabold text-sm shadow-xl border-2 border-white"
       >
-        {/* Onda de pulso sutil */}
         {!prefersReducedMotion && (
           <span
             className="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-25 pointer-events-none"

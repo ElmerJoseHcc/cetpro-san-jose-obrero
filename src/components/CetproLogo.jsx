@@ -1,11 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 
-/**
- * Escudo vectorial institucional inspirado en el emblema oficial del CETPRO "San José Obrero":
- * Engranaje azul profundo de 12 dientes (#0B3B8C), anillo blanco con leyenda institucional
- * y medallón central con lirio/herramienta simbólica de San José Obrero.
- */
 export default function CetproLogo({ className = 'w-11 h-11', animated = true }) {
   const teeth = Array.from({ length: 12 }, (_, idx) => idx * 30);
 
@@ -29,7 +24,6 @@ export default function CetproLogo({ className = 'w-11 h-11', animated = true })
           <path id="topArc" d="M 27,60 A 33,33 0 1,1 93,60" />
         </defs>
 
-        {/* 12 dientes del engranaje institucional */}
         <g fill="url(#cetproGearBlue)">
           {teeth.map((angle) => (
             <rect
@@ -45,11 +39,9 @@ export default function CetproLogo({ className = 'w-11 h-11', animated = true })
           <circle cx="60" cy="60" r="46" />
         </g>
 
-        {/* Anillo blanco institucional */}
         <circle cx="60" cy="60" r="36.5" fill="#FFFFFF" />
         <circle cx="60" cy="60" r="35.5" stroke="#CBD5E1" strokeWidth="0.75" />
 
-        {/* Texto curvo superior */}
         <text
           fill="#0B3B8C"
           fontSize="4.7"
@@ -62,7 +54,6 @@ export default function CetproLogo({ className = 'w-11 h-11', animated = true })
           </textPath>
         </text>
 
-        {/* Medallón central ovalado */}
         <ellipse
           cx="60"
           cy="58"
@@ -73,7 +64,6 @@ export default function CetproLogo({ className = 'w-11 h-11', animated = true })
           strokeWidth="1.8"
         />
 
-        {/* Símbolo estilizado: Lirio de San José + Iniciales SJO */}
         <path
           d="M60 43 C58 47, 55 49, 55 52 C55 54.5, 57.2 56, 60 56 C62.8 56, 65 54.5, 65 52 C65 49, 62 47, 60 43 Z"
           fill="url(#cetproGoldAccent)"
@@ -96,7 +86,6 @@ export default function CetproLogo({ className = 'w-11 h-11', animated = true })
           SJO
         </text>
 
-        {/* Leyenda inferior */}
         <text
           x="60"
           y="88.5"

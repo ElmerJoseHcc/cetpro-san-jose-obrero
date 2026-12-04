@@ -12,7 +12,6 @@ export default function Footer() {
     <footer className="bg-cetpro-navy text-blue-100 border-t border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
-          {/* Columna 1: Identidad */}
           <div className="lg:col-span-5">
             <div className="flex items-center gap-3.5">
               <CetproLogo className="w-13 h-13" animated={false} />
@@ -32,7 +31,6 @@ export default function Footer() {
               del Perú. Directora: <strong className="text-white">{institution.director}</strong>.
             </p>
 
-            {/* Resoluciones y Códigos Oficiales */}
             <div className="mt-5 flex flex-wrap gap-2 text-xs">
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/8 border border-white/12 text-blue-100 font-medium">
                 <FileBadge className="w-3.5 h-3.5 text-amber-400" aria-hidden="true" />
@@ -47,7 +45,6 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Columna 2: Enlaces Rápidos */}
           <div className="lg:col-span-3">
             <h3 className="text-sm font-extrabold uppercase tracking-wider text-amber-300 mb-4">
               Navegación Rápida
@@ -85,7 +82,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Columna 3: Contacto y Sede */}
           <div className="lg:col-span-4">
             <h3 className="text-sm font-extrabold uppercase tracking-wider text-amber-300 mb-4">
               Sede y Contacto Oficial
@@ -146,7 +142,6 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Barra Inferior */}
         <div className="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-200/75 sm:pr-44">
           <p className="text-center sm:text-left">
             © {currentYear} <strong className="text-white">{institution.fullName}</strong>. Todos

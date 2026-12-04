@@ -26,7 +26,6 @@ export default function AboutSection() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
-          {/* Columna Visual */}
           <motion.div
             initial={{ opacity: 0, x: -28 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -58,7 +57,6 @@ export default function AboutSection() {
               </div>
             </div>
 
-            {/* Sello flotante con Escudo Institucional */}
             <motion.div
               whileHover={{ scale: 1.03, y: -3 }}
               className="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:-right-6 bg-white dark:bg-slate-900 rounded-2xl p-4 shadow-card border border-slate-200/90 dark:border-slate-700 flex items-center gap-3.5 max-w-full sm:max-w-xs"
@@ -78,7 +76,6 @@ export default function AboutSection() {
             </motion.div>
           </motion.div>
 
-          {/* Columna de Contenido Institucional */}
           <motion.div
             initial={{ opacity: 0, y: 28 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -86,7 +83,6 @@ export default function AboutSection() {
             transition={{ duration: 0.65, ease: 'easeOut' }}
             className="lg:col-span-7"
           >
-            {/* Códigos Oficiales en Badge Discreto */}
             <div className="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 dark:bg-blue-950/70 border border-blue-200/80 dark:border-blue-800/60 text-xs font-semibold text-cetpro-blue dark:text-sky-300 mb-4">
               <FileBadge className="w-4 h-4 shrink-0" aria-hidden="true" />
               <span>
@@ -132,7 +128,6 @@ export default function AboutSection() {
               con el sector productivo local y regional.
             </p>
 
-            {/* Tarjeta de Dirección Institucional */}
             <motion.div
               whileHover={{ y: -3 }}
               className="mt-6 rounded-2xl bg-white dark:bg-slate-900 p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4"
@@ -160,7 +155,6 @@ export default function AboutSection() {
               </div>
             </motion.div>
 
-            {/* Compromiso Ambiental */}
             <motion.div
               whileHover={{ y: -3 }}
               className="mt-4 rounded-2xl bg-white dark:bg-slate-900 p-5 border border-slate-200/85 dark:border-slate-800 hover:border-emerald-300 dark:hover:border-emerald-600/60 shadow-sm transition-colors flex items-start gap-3.5"
@@ -188,7 +182,6 @@ export default function AboutSection() {
           </motion.div>
         </div>
 
-        {/* BANNER PROTAGÓNICO: ESPACIO INCLUSIVO DE CUIDADO INFANTIL (PLUS DIFERENCIAL) */}
         <motion.div
           id="cuidado-infantil"
           initial={{ opacity: 0, y: 28 }}
@@ -197,7 +190,6 @@ export default function AboutSection() {
           transition={{ duration: 0.6 }}
           className="mt-14 sm:mt-16 relative rounded-3xl overflow-hidden bg-gradient-to-r from-cetpro-navy via-cetpro-blue to-[#1E3A8A] text-white p-6 sm:p-10 lg:p-12 shadow-card border-2 border-amber-400/60"
         >
-          {/* Brillo decorativo cálido */}
           <div
             className="absolute -top-20 -right-20 w-72 h-72 rounded-full bg-amber-400/20 blur-3xl pointer-events-none"
             aria-hidden="true"

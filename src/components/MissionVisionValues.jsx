@@ -26,14 +26,12 @@ export default function MissionVisionValues() {
       aria-labelledby="mvv-heading"
       className="py-16 sm:py-20 lg:py-28 bg-white dark:bg-slate-950 relative overflow-hidden transition-colors"
     >
-      {/* Decoración sutil superior */}
       <div
         className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-slate-200 dark:via-slate-800 to-transparent"
         aria-hidden="true"
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Encabezado de Sección */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -56,9 +54,7 @@ export default function MissionVisionValues() {
           </p>
         </motion.div>
 
-        {/* Tarjetas de Misión y Visión */}
         <div className="mt-12 grid md:grid-cols-2 gap-6 lg:gap-8">
-          {/* Misión */}
           <motion.article
             initial={{ opacity: 0, y: 26 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -90,7 +86,6 @@ export default function MissionVisionValues() {
             </div>
           </motion.article>
 
-          {/* Visión */}
           <motion.article
             initial={{ opacity: 0, y: 26 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -125,7 +120,6 @@ export default function MissionVisionValues() {
           </motion.article>
         </div>
 
-        {/* 5 Tarjetas de Valores Institucionales (sin Sello SJO 01..05) */}
         <div className="mt-14 sm:mt-16">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-8">
             <div>

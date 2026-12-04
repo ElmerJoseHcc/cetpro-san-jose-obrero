@@ -279,13 +279,11 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
       aria-labelledby="contact-heading"
       className="py-16 sm:py-20 lg:py-28 bg-slate-100/80 dark:bg-slate-900/40 relative overflow-hidden transition-colors"
     >
-      {/* Región aria-live cortés única para anunciar errores de campo */}
       <div aria-live="polite" className="visually-hidden">
         {liveErrorAnnouncement}
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Encabezado */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -308,9 +306,7 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
           </p>
         </motion.div>
 
-        {/* Fila 1: Formulario + Canales Directos */}
         <div className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
-          {/* Columna Izquierda: Formulario de Envío de Correo */}
           <motion.div
             initial={{ opacity: 0, y: 26 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -348,7 +344,6 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
               onSubmit={handleSubmit}
               className="space-y-5"
             >
-              {/* Campo Honeypot invisible para bots */}
               <div className="visually-hidden" aria-hidden="true">
                 <label htmlFor="contact-honeypot">No completar este campo</label>
                 <input
@@ -362,7 +357,6 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
                 />
               </div>
 
-              {/* Nombre Completo */}
               <div>
                 <label
                   htmlFor="contact-fullName"
@@ -404,7 +398,6 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
                 )}
               </div>
 
-              {/* Correo Electrónico y Asunto */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
                   <label
@@ -484,7 +477,6 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
                 </div>
               </div>
 
-              {/* Mensaje */}
               <div>
                 <label
                   htmlFor="contact-message"
@@ -524,7 +516,6 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
                 )}
               </div>
 
-              {/* Estado de Envío Exitoso / Error */}
               {submitStatus === 'success' && (
                 <motion.div
                   initial={{ opacity: 0, y: 8 }}
@@ -565,7 +556,6 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
                 </motion.div>
               )}
 
-              {/* Botón de Envío Animado */}
               <motion.button
                 type="submit"
                 disabled={submitStatus === 'submitting'}
@@ -588,7 +578,6 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
             </form>
           </motion.div>
 
-          {/* Columna Derecha: Canales Directos + Horario */}
           <motion.div
             initial={{ opacity: 0, y: 26 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -646,7 +635,6 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
               </div>
             </div>
 
-            {/* Resumen de Atención Presencial */}
             <div className="mt-6 rounded-2xl bg-slate-50 dark:bg-slate-800/70 p-4 border border-slate-200/80 dark:border-slate-700/80">
               <div className="flex items-start gap-3">
                 <Clock
@@ -667,7 +655,6 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
           </motion.div>
         </div>
 
-        {/* Fila 2: MAPA INTERACTIVO DE GOOGLE MAPS */}
         <motion.div
           initial={{ opacity: 0, y: 28 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -675,10 +662,8 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
           transition={{ duration: 0.6 }}
           className="mt-10 rounded-3xl bg-white dark:bg-slate-900 overflow-hidden shadow-card border border-slate-200/90 dark:border-slate-800 transition-colors"
         >
-          {/* Cabecera del Mapa */}
           <div className="p-5 sm:p-8 bg-gradient-to-r from-slate-900 via-cetpro-navy to-cetpro-blue text-white flex flex-col lg:flex-row lg:items-center justify-between gap-5 sm:gap-6">
             <div className="flex items-start gap-3.5 sm:gap-4">
-              {/* Ícono oficial estilo Google Maps */}
               <div className="w-12 h-12 sm:w-13 sm:h-13 p-2.5 rounded-2xl bg-white shadow-lg flex items-center justify-center shrink-0 mt-0.5">
                 <svg viewBox="0 0 48 48" className="w-7 h-7" aria-hidden="true">
                   <path
@@ -720,7 +705,6 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
               </div>
             </div>
 
-            {/* Controles de Vista (Satélite / Mapa) + Cómo Llegar */}
             <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 w-full lg:w-auto">
               <div
                 role="group"
@@ -767,7 +751,6 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
             </div>
           </div>
 
-          {/* Contenedor Amplio de Google Maps */}
           <div className="relative h-[340px] sm:h-[470px] w-full bg-slate-200 dark:bg-slate-800">
             <iframe
               key={mapViewMode}
@@ -783,7 +766,6 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
             />
           </div>
 
-          {/* Pie del Mapa */}
           <div className="px-5 sm:px-8 py-4 bg-slate-50 dark:bg-slate-900 border-t border-slate-200/80 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:pr-48 text-xs sm:text-sm">
             <span className="text-slate-600 dark:text-slate-300 font-medium">
               Coordenadas exactas:{' '}

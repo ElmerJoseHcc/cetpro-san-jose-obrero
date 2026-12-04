@@ -21,7 +21,6 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Sincroniza la sección activa usando IntersectionObserver
   useEffect(() => {
     const sectionIds = NAV_LINKS.map((item) => item.href.replace('#', ''));
     const elements = sectionIds
@@ -46,7 +45,6 @@ export default function Navbar() {
     return () => observer.disconnect();
   }, []);
 
-  // Cerrar menú móvil con tecla Escape
   useEffect(() => {
     if (!mobileMenuOpen) return undefined;
     const onKeyDown = (e) => {
@@ -71,7 +69,6 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between gap-2 sm:gap-4">
-          {/* Identidad / Marca */}
           <a
             href="#inicio"
             onClick={() => handleLinkClick('#inicio')}
@@ -98,7 +95,6 @@ export default function Navbar() {
             </div>
           </a>
 
-          {/* Navegación Desktop */}
           <nav aria-label="Navegación principal" className="hidden lg:flex items-center gap-1">
             <ul
               className="flex items-center gap-1"
@@ -153,7 +149,6 @@ export default function Navbar() {
             </ul>
           </nav>
 
-          {/* CTA Inscríbete + Menú Móvil */}
           <div className="flex items-center gap-2.5 shrink-0">
             <motion.a
               href="#contacto"
@@ -189,7 +184,6 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Panel de Navegación Móvil */}
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
