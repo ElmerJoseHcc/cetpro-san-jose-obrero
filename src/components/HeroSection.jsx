@@ -239,7 +239,7 @@ export default function HeroSection() {
                       Espacio Inclusivo de Cuidado Infantil
                     </h3>
                     <p className="mt-1 text-xs text-amber-100/95 leading-relaxed">
-                      Ambiente seguro y gratuito para hijos <strong className="text-white underline decoration-amber-300">menores de 5 años</strong> mientras estudias. ¡Una ventaja única frente a otros CETPRO que no admiten ingreso con niños!
+                      Ambiente seguro y gratuito para hijos <strong className="text-white underline decoration-amber-300">menores de 5 años</strong> mientras estudias. ¡Una ventaja única frente a otros CETPRO que no admiten el ingreso con niños!
                     </p>
                   </div>
                 </div>
@@ -257,7 +257,7 @@ export default function HeroSection() {
               </ul>
 
               <div className="mt-5 pt-4 border-t border-white/15 flex items-center justify-between text-xs text-blue-200">
-                <span>1,024 horas efectivas / año</span>
+                <span>1 024 horas efectivas / año</span>
                 <a
                   href="#admision"
                   className="font-bold text-amber-300 hover:text-amber-200 underline underline-offset-4"

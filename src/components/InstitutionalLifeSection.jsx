@@ -22,11 +22,11 @@ const BENEFIT_ICONS = {
 };
 
 const KEY_DATES = [
-  { date: 'Marzo y Agosto', event: 'Inicio del I y II Semestre Académico' },
-  { date: '01 de Mayo', event: 'Fiesta Patronal San José Obrero' },
-  { date: '14 de Junio', event: 'Aniversario Institucional del CETPRO' },
-  { date: 'Julio y Noviembre', event: 'I y II Día del Emprendimiento' },
-  { date: 'Setiembre', event: 'Semana Técnica y Exposición de Proyectos' },
+  { date: 'Marzo y agosto', event: 'Inicio del I y II Semestre Académico' },
+  { date: '1 de mayo', event: 'Fiesta Patronal de San José Obrero' },
+  { date: '14 de junio', event: 'Aniversario Institucional del CETPRO' },
+  { date: 'Julio y noviembre', event: 'I y II Día del Emprendimiento' },
+  { date: 'Septiembre', event: 'Semana Técnica y Exposición de Proyectos' },
   { date: 'Diciembre', event: 'Clausura y Ceremonia de Graduación' },
 ];
 
@@ -129,7 +129,7 @@ export default function InstitutionalLifeSection() {
                   Calendario de Actividades Institucionales
                 </h3>
                 <p className="text-xs sm:text-sm text-blue-100/85">
-                  176 días lectivos y 1,024 horas efectivas distribuidas en dos semestres formativos
+                  176 días lectivos y 1 024 horas efectivas distribuidas en dos semestres formativos
                 </p>
               </div>
             </div>

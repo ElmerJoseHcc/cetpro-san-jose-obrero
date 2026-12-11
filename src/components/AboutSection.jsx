@@ -119,13 +119,13 @@ export default function AboutSection() {
               <span className="font-semibold text-slate-800 dark:text-slate-100">
                 {institution.creationRdr}
               </span>{' '}
-              y convertido a CETPRO por{' '}
+              y convertido en CETPRO por{' '}
               <span className="font-semibold text-slate-800 dark:text-slate-100">
                 {institution.conversionRdr}
               </span>
-              , formamos jóvenes y adultos bajo los Lineamientos Académicos Generales del MINEDU y
-              el Catálogo Nacional de la Oferta Formativa (CNOF), articulando la enseñanza práctica
-              con el sector productivo local y regional.
+              , nuestro centro forma a jóvenes y adultos bajo los Lineamientos Académicos Generales
+              del MINEDU y el Catálogo Nacional de la Oferta Formativa (CNOF), articulando la
+              enseñanza práctica con el sector productivo local y regional.
             </p>
 
             <motion.div
@@ -176,7 +176,7 @@ export default function AboutSection() {
             <div className="mt-4 inline-flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
               <ShieldCheck className="w-4 h-4 text-cetpro-blue dark:text-sky-400 shrink-0" aria-hidden="true" />
               <span>
-                Concordado con la Ley General de Educación N° 28044 y R.V.M. N° 188-2020-MINEDU.
+                Concordado con la Ley General de Educación N.º 28044 y la R.V.M. N.º 188-2020-MINEDU.
               </span>
             </div>
           </motion.div>

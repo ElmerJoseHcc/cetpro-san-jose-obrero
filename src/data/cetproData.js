@@ -14,7 +14,7 @@ export const STATS_DATA = [
     value: 36,
     suffix: ' años',
     label: 'De trayectoria educativa',
-    detail: 'Creado por R.D.R. Nº 0679-1989 y convertido a CETPRO por R.D.R. Nº 7809-2014',
+    detail: 'Creado por R.D.R. N.º 0679-1989 y convertido en CETPRO por R.D.R. N.º 7809-2014',
     icon: 'Award',
   },
   {
@@ -50,7 +50,7 @@ export const MISSION_VISION = {
   mission:
     'Somos una institución educativa de formación técnica e inclusiva que atiende a jóvenes y adultos, con un servicio de calidad, bajo un enfoque por competencias emprendedoras para su inserción en el mercado laboral, capaz de preservar las condiciones ambientales sostenibles y contribuir al desarrollo local, regional y nacional.',
   vision:
-    'Al 2027 ser una institución de excelencia educativa líderes en la región basada en valores, formando estudiantes competentes, emprendedores que prevén riesgos y se inserten al sector productivo bajo un enfoque ambiental.',
+    'Al 2027, ser una institución de excelencia educativa, líder en la región y basada en valores, formando estudiantes competentes y emprendedores que prevén riesgos y se insertan en el sector productivo bajo un enfoque ambiental.',
 };
 
 export const VALUES_DATA = [
@@ -82,7 +82,7 @@ export const VALUES_DATA = [
     id: 'perseverancia',
     title: 'Perseverancia',
     description:
-      'Fomentamos la constancia, disciplina y superación continua para culminar con éxito las metas académicas y emprendimientos trazados.',
+      'Fomentamos la constancia, disciplina y superación continua para culminar con éxito las metas académicas y los emprendimientos trazados.',
     icon: 'TrendingUp',
     accent: 'from-indigo-600 to-blue-900',
   },
@@ -130,24 +130,6 @@ export const SPECIALTIES_DATA = [
     modules: [
       'Trazado de patrones y operatividad de máquinas',
       'Confección de prendas de vestir y control de calidad',
-    ],
-  },
-  {
-    id: 'computacion-informatica',
-    title: 'Computación e Informática Aplicada',
-    category: 'Tecnologías Digitales',
-    duration: '2 Módulos Formativos (Anual / Semestral)',
-    hours: '512 h por módulo',
-    certification: 'Certificación Modular Oficial a nombre del MINEDU',
-    image:
-      'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=80',
-    icon: 'Monitor',
-    badge: 'Competencias digitales',
-    description:
-      'Desarrolla habilidades en ofimática empresarial, diseño gráfico publicitario, herramientas digitales para negocios y soporte informático básico.',
-    modules: [
-      'Ofimática profesional y gestión de datos digitales',
-      'Diseño gráfico digital y herramientas para negocios',
     ],
   },
   {
@@ -209,9 +191,9 @@ export const INSTITUTIONAL_BENEFITS = [
   {
     id: 'ferias',
     title: 'Ferias de Proyectos y Semana Técnica',
-    period: 'Julio y Setiembre',
+    period: 'Julio y septiembre',
     description:
-      'Exposición abierta de productos, innovaciones y servicios creados en nuestras aulas-taller durante la Semana Técnica y jornadas productivas.',
+      'Exposición abierta de productos, innovaciones y servicios creados en nuestras aulas-taller durante la Semana Técnica y las jornadas productivas.',
     icon: 'Rocket',
   },
   {
@@ -225,7 +207,7 @@ export const INSTITUTIONAL_BENEFITS = [
   {
     id: 'proyeccion-social',
     title: 'Campañas de Proyección Social y Salud',
-    period: 'Mayo a Noviembre',
+    period: 'Mayo a noviembre',
     description:
       'Servicio solidario a la comunidad de Subtanjalla e Ica mediante campañas gratuitas de corte de cabello y jornadas preventivas de salud.',
     icon: 'Heart',
@@ -233,7 +215,7 @@ export const INSTITUTIONAL_BENEFITS = [
   {
     id: 'alianzas',
     title: 'Alianzas Estratégicas para Prácticas Reales',
-    period: 'Convenios Activos',
+    period: 'Convenios activos',
     description:
       'Articulación con empresas, talleres e instituciones aliadas para realizar Experiencias Formativas en Situaciones Reales de Trabajo (EFSRT).',
     icon: 'Handshake',
@@ -241,7 +223,7 @@ export const INSTITUTIONAL_BENEFITS = [
   {
     id: 'certificacion',
     title: 'Certificación Modular Oficial MINEDU',
-    period: '1,024 Horas Anuales',
+    period: '1 024 horas anuales',
     description:
       'Al aprobar cada módulo formativo y tus prácticas, obtienes certificación oficial con valor para el empleo dependiente o tu negocio propio.',
     icon: 'BadgeCheck',
@@ -292,7 +274,7 @@ export const FAQ_DATA = [
     id: 'faq-requisitos',
     question: '¿Cuáles son los requisitos de edad y estudios previos para matricularme?',
     answer:
-      'Atendemos a jóvenes (a partir de los 14 años con autorización de su apoderado) y adultos sin límite de edad. Para los módulos formativos del ciclo auxiliar técnico no es indispensable haber concluido la educación secundaria; solo necesitas copia de tu DNI y ganas de superación.',
+      'Atendemos a jóvenes (a partir de los 14 años, con autorización de su apoderado) y adultos sin límite de edad. Para los módulos formativos del ciclo Auxiliar Técnico no es indispensable haber concluido la educación secundaria; solo necesitas copia de tu DNI y ganas de superación.',
   },
   {
     id: 'faq-costos',
@@ -304,20 +286,20 @@ export const FAQ_DATA = [
     id: 'faq-horarios',
     question: '¿En qué horarios y periodos se desarrollan las clases?',
     answer:
-      'Nuestro año académico se organiza en dos semestres formativos (Marzo a Julio y Agosto a Diciembre), sumando 176 días lectivos y más de 1,024 horas efectivas de formación práctica de lunes a viernes. Contamos con horarios flexibles pensados para jóvenes, madres de familia y trabajadores.',
+      'Nuestro año académico se organiza en dos semestres formativos (de marzo a julio y de agosto a diciembre), sumando 176 días lectivos y más de 1 024 horas efectivas de formación práctica de lunes a viernes. Contamos con horarios flexibles pensados para jóvenes, madres de familia y trabajadores.',
   },
   {
     id: 'faq-cuidado-infantil',
     question: '¿Cuentan con facilidades para madres estudiantes con hijos pequeños?',
     answer:
-      '¡Sí! Como parte de nuestro sello de institución acogedora e inclusiva, contamos con un espacio implementado y seguro para la atención y cuidado de niños y niñas menores de 5 años, hijos de nuestras estudiantes, facilitando su permanencia y culminación académica.',
+      '¡Sí! Como parte de nuestro sello de institución acogedora e inclusiva, contamos con un espacio implementado y seguro para la atención y el cuidado de niños y niñas menores de 5 años, hijos de nuestras estudiantes, facilitando su permanencia y culminación académica.',
   },
 ];
 
 export const CONTACT_SUBJECTS = [
   { value: 'Informes de matrícula', label: 'Informes de matrícula y vacantes' },
-  { value: 'Especialidades', label: 'Consulta sobre Especialidades y Horarios' },
-  { value: 'Convenios', label: 'Alianzas estratégicas y Convenios empresariales' },
-  { value: 'Certificación', label: 'Trámites y Certificación Modular' },
+  { value: 'Especialidades', label: 'Consulta sobre especialidades y horarios' },
+  { value: 'Convenios', label: 'Alianzas estratégicas y convenios empresariales' },
+  { value: 'Certificación', label: 'Trámites y certificación modular' },
   { value: 'Otro', label: 'Otro asunto institucional' },
 ];

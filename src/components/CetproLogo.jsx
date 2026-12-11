@@ -50,7 +50,7 @@ export default function CetproLogo({ className = 'w-11 h-11', animated = true })
           fontFamily="Plus Jakarta Sans, Inter, sans-serif"
         >
           <textPath href="#topArc" startOffset="50%" textAnchor="middle">
-            CENTRO DE EDUCACIÓN TÉCNICO PRODUCTIVA
+            CENTRO DE EDUCACIÓN TÉCNICO-PRODUCTIVA
           </textPath>
         </text>
 

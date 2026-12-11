@@ -590,7 +590,7 @@ export default function ContactSection({ preselectedSpecialty, onClearPreselecte
                 Canales de Atención Directa
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-300 mb-6">
-                Comunícate directamente con Secretaría y Dirección del{' '}
+                Comunícate directamente con la Secretaría y la Dirección del{' '}
                 <strong className="text-slate-800 dark:text-white">
                   {SITE_CONFIG.institution.shortName}
                 </strong>

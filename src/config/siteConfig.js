@@ -1,21 +1,21 @@
 export const SITE_CONFIG = {
   institution: {
     shortName: 'CETPRO "San José Obrero"',
-    fullName: 'Centro de Educación Técnico Productiva "San José Obrero"',
+    fullName: 'Centro de Educación Técnico-Productiva "San José Obrero"',
     dre: 'DRE Ica',
     ugel: 'UGEL Ica',
     modality: 'Educación Técnico-Productiva',
     director: 'Mag. TRUDY M. SAAVEDRA NEYRA',
     localCode: '213657',
     modularCode: '1671239',
-    creationRdr: 'R.D.R. Nº 0679-1989',
-    conversionRdr: 'R.D.R. Nº 7809-2014',
+    creationRdr: 'R.D.R. N.º 0679-1989',
+    conversionRdr: 'R.D.R. N.º 7809-2014',
     anniversaryDate: '14 de junio',
-    patronDate: '01 de mayo (San José Obrero)',
+    patronDate: '1 de mayo (San José Obrero)',
     address:
-      'Colinas de Fonavi La Angostura Q 2 (Q, 11004), Distrito de Subtanjalla, Provincia de Ica, Región Ica',
+      'Colinas de Fonavi La Angostura Q 2 (Q, 11004), distrito de Subtanjalla, provincia de Ica, región Ica',
     shortAddress: 'Colinas de Fonavi La Angostura Q 2 (Q, 11004), Subtanjalla - Ica',
-    schedule: 'Lunes a Viernes: Turno Tarde / Noche (según especialidad)',
+    schedule: 'Lunes a viernes: turno tarde / noche (según especialidad)',
   },
 
   contact: {

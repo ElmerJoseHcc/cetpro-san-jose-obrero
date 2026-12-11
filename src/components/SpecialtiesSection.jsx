@@ -3,7 +3,6 @@ import { motion } from 'framer-motion';
 import {
   Scissors,
   Shirt,
-  Monitor,
   ChefHat,
   Palette,
   Briefcase,
@@ -19,7 +18,6 @@ import { getWhatsAppUrl } from '../config/siteConfig';
 const SPECIALTY_ICONS = {
   Scissors,
   Shirt,
-  Monitor,
   ChefHat,
   Palette,
   Briefcase,
@@ -91,7 +89,7 @@ export default function SpecialtiesSection({ onSelectSpecialty }) {
           </div>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+        <div className="flex flex-wrap justify-center gap-6 sm:gap-7">
           {SPECIALTIES_DATA.map((item, idx) => {
             const IconComponent = SPECIALTY_ICONS[item.icon] || Briefcase;
             const hasImgError = imageErrors[item.id];
@@ -104,13 +102,13 @@ export default function SpecialtiesSection({ onSelectSpecialty }) {
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.5, delay: idx * 0.07 }}
                 whileHover={{ y: -7 }}
-                className="group rounded-3xl bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 overflow-hidden shadow-xl border border-white/10 dark:border-slate-800 hover:border-amber-400/70 dark:hover:border-amber-400/70 transition-all flex flex-col"
+                className="w-full md:w-[calc(50%-0.875rem)] lg:w-[calc(33.333%-1.2rem)] group rounded-3xl bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 overflow-hidden shadow-xl border border-white/10 dark:border-slate-800 hover:border-amber-400/70 dark:hover:border-amber-400/70 transition-all flex flex-col"
               >
                 <div className="relative h-52 overflow-hidden bg-gradient-to-br from-cetpro-navy via-cetpro-blue to-sky-700">
                   {!hasImgError ? (
                     <img
                       src={item.image}
-                      alt={`Taller de ${item.title} en CETPRO San José Obrero`}
+                      alt={`Taller de ${item.title} en el CETPRO San José Obrero`}
                       loading="lazy"
                       onError={() => handleImageError(item.id)}
                       width="600"
